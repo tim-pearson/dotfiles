@@ -89,3 +89,23 @@ o.bind("SUPER + SHIFT + E", "Copy email address", "~/.config/clipboard/clipsave.
 
 hl.unbind("SUPER + S")
 o.bind("SUPER + S", "Sporetify mini-player", "omarchy shell -q sporetify toggleMini")
+
+
+
+-- Move windows silently to workspaces (without following)
+for i = 1, 10 do
+  local key = i % 10
+  local code = 9 + i
+  local workspace = tostring(i)
+
+  hl.unbind("SUPER + SHIFT + code:" .. code)
+
+  o.bind(
+    "SUPER + SHIFT + code:" .. code,
+    "Move silently to workspace " .. workspace,
+    hl.dsp.window.move({
+      workspace = workspace,
+      follow = false
+    })
+  )
+end
