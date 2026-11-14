@@ -104,6 +104,15 @@ function rsync-from-dellio() {
     rsync -avh --progress "tidy@dellio:${src}" "$HOME/rcv_dir/"
 }
 
+function rsync-to-dellio() {
+    rsync -avh --progress "$@"  "eddy@delloc:/home/tidy/rcv_dir/"
+}
+
+function rsync-from-dellio() {
+    local src="$1"
+    rsync -avh --progress "eddy@delloc:${src}" "$HOME/rcv_dir/"
+}
+
 function kwin() {
   echo "Click on the window you want to kill..."
   pid=$(xprop | awk '/_NET_WM_PID\(CARDINAL\)/ { print $NF }')
