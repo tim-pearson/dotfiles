@@ -35,7 +35,6 @@ alias ev="evince"
 alias squelchbox-mpk="squelchbox --backend alsa --midi-input \"MPK Mini Mk II:MPK Mini Mk II MIDI 1 16:0\""
 
 alias op="omarchy plugin"
-alias cat="bat"
 
 function ma(){
   mamba activate $1

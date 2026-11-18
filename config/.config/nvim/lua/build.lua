@@ -5,9 +5,9 @@ local term_buf = nil
 local pending = ""
 local BUILD_CMD = {
   "make",
+  "-j8",
   "-C",
   "build",
-  "interpolator_tests",
 }
 local function strip_ansi(line)
   return line:gsub("\27%[[0-9;?]*[ -/]*[@-~]", "")
