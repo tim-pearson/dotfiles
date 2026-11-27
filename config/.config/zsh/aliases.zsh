@@ -30,16 +30,14 @@ alias ee="exit"
 alias gtr="git log --graph --all --decorate --oneline"
 alias copy='wl-copy'
 alias ev="evince"
+alias ma="mamba"
 
 # alias carla="QT_QPA_PLATFORM=xcb carla"
 alias squelchbox-mpk="squelchbox --backend alsa --midi-input \"MPK Mini Mk II:MPK Mini Mk II MIDI 1 16:0\""
 
 alias op="omarchy plugin"
 
-function ma(){
-  mamba activate $1
-  source ~/.zshrc
-}
+
 function print_files() {
     local dir="$1"
     if [[ ! -d "$dir" ]]; then
@@ -103,13 +101,22 @@ function rsync-from-dellio() {
     rsync -avh --progress "tidy@dellio:${src}" "$HOME/rcv_dir/"
 }
 
-function rsync-to-dellio() {
+function rsync-to-delloc() {
     rsync -avh --progress "$@"  "eddy@delloc:/home/tidy/rcv_dir/"
 }
 
-function rsync-from-dellio() {
+function rsync-from-delloc() {
     local src="$1"
     rsync -avh --progress "eddy@delloc:${src}" "$HOME/rcv_dir/"
+}
+# Irish WSL machine
+function rsync-to-irish() {
+    rsync -avh --progress "$@" "irish@100.109.113.64:/home/irish/rcv_dir/"
+}
+
+function rsync-from-irish() {
+    local src="$1"
+    rsync -avh --progress "irish@100.109.113.64:${src}" "$HOME/rcv_dir/"
 }
 
 function kwin() {

@@ -59,8 +59,6 @@ o.bind("SUPER + SHIFT + J", "Move window down", hl.dsp.window.move({ direction =
 o.bind("SUPER + SHIFT + K", "Move window up", hl.dsp.window.move({ direction = "u" }))
 o.bind("SUPER + SHIFT + L", "Move window right", hl.dsp.window.move({ direction = "r" }))
 
-
-
 -- Super + D → Omarchy menu
 hl.unbind("SUPER + D")
 o.bind("SUPER + D", "Omarchy menu", "omarchy-menu toggle root")
@@ -73,11 +71,8 @@ o.bind("SUPER + SHIFT + Q", "Close window", hl.dsp.window.close())
 -- Super + F, then K → keybindings
 o.bind("SUPER + W", "Keybindings", "omarchy menu keybindings")
 
-
-
 -- Super + B → Bitwarden
-o.bind("SUPER + B", "Bitwarden", "omarchy-shell io.github.elevate08.qs-bitwarden-cli toggle")
-
+o.bind("SUPER + P", "Bitwarden", "omarchy-shell io.github.elevate08.qs-bitwarden-cli toggle")
 
 hl.unbind("SUPER + F")
 o.bind("SUPER + F", "Full width", hl.dsp.window.fullscreen({ mode = "maximized" }))
@@ -85,27 +80,35 @@ o.bind("SUPER + F", "Full width", hl.dsp.window.fullscreen({ mode = "maximized" 
 hl.unbind("SUPER + SHIFT + E")
 o.bind("SUPER + SHIFT + E", "Copy email address", "~/.config/clipboard/clipsave.sh")
 
-
-
 hl.unbind("SUPER + S")
 o.bind("SUPER + S", "Sporetify mini-player", "omarchy shell -q sporetify toggleMini")
 
-
+hl.unbind("SUPER + M")
+o.bind("SUPER + M", "Mathpad draw", "mathpad")
 
 -- Move windows silently to workspaces (without following)
 for i = 1, 10 do
-  local key = i % 10
-  local code = 9 + i
-  local workspace = tostring(i)
+	local key = i % 10
+	local code = 9 + i
+	local workspace = tostring(i)
 
-  hl.unbind("SUPER + SHIFT + code:" .. code)
+	hl.unbind("SUPER + SHIFT + code:" .. code)
 
-  o.bind(
-    "SUPER + SHIFT + code:" .. code,
-    "Move silently to workspace " .. workspace,
-    hl.dsp.window.move({
-      workspace = workspace,
-      follow = false
-    })
-  )
+	o.bind(
+		"SUPER + SHIFT + code:" .. code,
+		"Move silently to workspace " .. workspace,
+		hl.dsp.window.move({
+			workspace = workspace,
+			follow = false,
+		})
+	)
 end
+
+
+
+
+-- Tablet mode + OSK (tablet-companion package — editable via the bar-widget gear).
+o.bind("SUPER + SHIFT + T", "Tablet mode toggle", "~/.config/hypr/scripts/tablet-mode.sh toggle")
+o.bind("SUPER + B", "On-screen keyboard", "~/.config/hypr/scripts/osk-toggle.sh")
+o.bind("SUPER + SHIFT + P", "Finger touch toggle", "~/.config/hypr/scripts/touch-toggle.sh toggle")
+

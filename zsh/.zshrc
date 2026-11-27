@@ -144,16 +144,6 @@ function fuck() {
 ssh-add -q ~/.ssh/proton 2>/dev/null
 
 
-
-# Pretty Mamba environment indicator
-#     if [[ -n "$CONDA_DEFAULT_ENV" ]]; then
-# precmd() {
-#         MAMBA_PROMPT="%F{magenta}󰌠 ${CONDA_DEFAULT_ENV}%f "
-#     else
-#         MAMBA_PROMPT=""
-#     fi
-# }
-   
 # Build the prompt directly; avoid nested print -P
 setopt PROMPT_SUBST
 
@@ -184,33 +174,6 @@ if [[ -z "$TMUX" && -n "$TTY" ]]; then
   exec tmux
 fi
 
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/home/mit/miniforge3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/home/mit/miniforge3/etc/profile.d/conda.sh" ]; then
-        . "/home/mit/miniforge3/etc/profile.d/conda.sh"
-    else
-        export PATH="/home/mit/miniforge3/bin:$PATH"
-    fi
-fi
-unset __conda_setup
-# <<< conda initialize <<<
-#
-_mamba_envs() {
-    compadd ${(f)"$(mamba env list --json | python -c '
-import json, sys
-print("\n".join(e.rsplit("/", 1)[-1] for e in json.load(sys.stdin)["envs"]))
-')"}
-}
 
-_mamba_activate_completion() {
-    if [[ $words[2] == activate || $words[2] == "" ]]; then
-        _mamba_envs
-    fi
-}
 
-compdef _mamba_activate_completion mamba
-compdef _mamba_envs ma
+

@@ -53,41 +53,29 @@
 -- CUSTOM
 
 hl.config({
-
-  windowrule = {
-    {
-      match = {
-        title = "SquelchBox",
-      },
-      float = true,
-      size = { 1400, 900 },
-    },
-  },
+	decoration = {
+		blur = {
+			enabled = true,
+			size = 4,
+			passes = 2,
+			-- ignore_opacity = true,
+		},
+	},
 })
 
+hl.window_rule({
+	match = {
+		class = "kitty",
+	},
+	opacity = "0.9 override 0.9 override",
+})
 
-hl.config({
-  decoration = {
-    blur = {
-      enabled = true,
-      size = 4,
-      passes = 2,
-    },
-  },
-
-  windowrule = {
-    {
-      match = {
-        title = "SquelchBox",
-      },
-      float = true,
-      size = { 1400, 900 },
-    },
-    {
-      match = {
-        class = "kitty",
-      },
-      blur = true,
-    },
-  },
+hl.window_rule({
+	name = "MathPad floating",
+	match = {
+		class = "Mathpad",
+	},
+	float = true,
+	size = "1200 850",
+	center = true,
 })

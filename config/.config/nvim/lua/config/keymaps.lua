@@ -47,17 +47,34 @@ vim.keymap.set({ "n", "t" }, "<A-t>", function()
   vim.cmd("resize | vertical resize")
 end, { desc = "Maximize current window" })
 
-vim.keymap.set("n", "<leader>b", function()
+vim.keymap.set("n", "<leader>C", function()
   require("build").build()
 end, { desc = "Build interpolator_tests" })
-
-
 
 -- vim.keymap.set("t", "<Esc>", "<C-\\><C-n>", {
 --   desc = "Terminal: enter normal mode",
 -- })
 
+vim.keymap.set("n", "<leader>fl", "<cmd>ObsidianFollowLink<cr>", { desc = "Follow Obsian Link" })
 
+-- Aerial
+-- Aerial
+vim.keymap.set("n", "<leader>at", "<cmd>AerialToggle<CR>", { desc = "Aerial: Toggle" })
+vim.keymap.set("n", "<leader>aT", "<cmd>AerialToggle!<CR>", { desc = "Aerial: Toggle (keep cursor)" })
 
-vim.keymap.set("n", "<leader>fl", "<cmd>ObsidianFollowLink<cr>",
-  { desc = "Follow Obsian Link" })
+vim.keymap.set("n", "<leader>ao", "<cmd>AerialOpen<CR>", { desc = "Aerial: Open" })
+vim.keymap.set("n", "<leader>aO", "<cmd>AerialOpen!<CR>", { desc = "Aerial: Open (keep cursor)" })
+vim.keymap.set("n", "<leader>aa", "<cmd>AerialOpenAll<CR>", { desc = "Aerial: Open all" })
+
+vim.keymap.set("n", "<leader>ac", "<cmd>AerialClose<CR>", { desc = "Aerial: Close" })
+vim.keymap.set("n", "<leader>aC", "<cmd>AerialCloseAll<CR>", { desc = "Aerial: Close all" })
+
+vim.keymap.set("n", "<leader>an", "<cmd>AerialNext<CR>", { desc = "Aerial: Next symbol" })
+vim.keymap.set("n", "<leader>ap", "<cmd>AerialPrev<CR>", { desc = "Aerial: Previous symbol" })
+vim.keymap.set("n", "<leader>ag", "<cmd>AerialGo<CR>", { desc = "Aerial: Go to symbol" })
+
+vim.keymap.set("n", "<leader>ai", "<cmd>AerialInfo<CR>", { desc = "Aerial: Debug info" })
+
+vim.keymap.set("n", "<leader>av", "<cmd>AerialNavToggle<CR>", { desc = "Aerial: Toggle nav" })
+vim.keymap.set("n", "<leader>aV", "<cmd>AerialNavOpen<CR>", { desc = "Aerial: Open nav" })
+vim.keymap.set("n", "<leader>aX", "<cmd>AerialNavClose<CR>", { desc = "Aerial: Close nav" })

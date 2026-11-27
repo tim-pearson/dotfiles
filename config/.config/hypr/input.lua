@@ -59,8 +59,20 @@
 -- CUSTOM
 -- Swap Caps Lock and Escape
 hl.config({
-  input = {
-    kb_options = "caps:swapescape",
-  },
+	input = {
+		kb_options = "caps:swapescape",
+	},
 })
 
+-- tablet-companion package (additive standalone block — merged with any above).
+hl.config({
+	input = {
+		touchpad = {
+			natural_scroll = false,
+			clickfinger_behavior = true,
+			-- Virtual-OSK key events trip libinput disable-while-typing;
+			-- on a convertible the "typing" is often the OSK itself.
+			disable_while_typing = false,
+		},
+	},
+})

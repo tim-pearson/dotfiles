@@ -31,12 +31,11 @@ vim.api.nvim_create_autocmd("BufWritePost", {
       "-interaction=nonstopmode",
       "main.tex",
     }, {
-      cwd = "/home/tim/workspace/mdls/latex_sfe_mdls/presenation",
+      cwd = "/home/eddy/latex_sfe_mdls/tgcc_presentation",
       detach = true,
     })
   end,
 })
-
 
 vim.api.nvim_create_autocmd({ "FileType", "BufEnter" }, {
   pattern = "*",
@@ -62,12 +61,7 @@ vim.api.nvim_create_autocmd("User", {
   end,
 })
 
-
-
-
-
 local lint = require("lint")
-
 
 lint.linters_by_ft = {
   python = { "pylint" },
