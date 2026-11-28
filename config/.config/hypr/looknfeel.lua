@@ -52,30 +52,59 @@
 --
 -- CUSTOM
 
+-- hl.config({
+-- 	decoration = {
+-- 		blur = {
+-- 			enabled = true,
+-- 			size = 8,
+-- 			passes = 3,
+-- 			ignore_opacity = true,
+-- 			new_optimizations = true,
+-- 		},
+-- 	},
+-- })
+
+-- hl.window_rule({
+-- 	match = {
+-- 		class = "kitty",
+-- 	},
+-- 	opacity = "0.9 override 0.9 override",
+-- })
+
+-- hl.window_rule({
+-- 	name = "MathPad floating",
+-- 	match = {
+-- 		class = "Mathpad",
+-- 	},
+-- 	float = true,
+-- 	size = "1200 850",
+-- 	center = true,
+-- })
+
+-- @omarchy-glass-start
 hl.config({
-	decoration = {
-		blur = {
-			enabled = true,
-			size = 4,
-			passes = 2,
-			-- ignore_opacity = true,
-		},
-	},
+  decoration = {
+    active_opacity = 0.78,
+    inactive_opacity = 0.68,
+    blur = {
+      enabled = true,
+      size = 6,
+      passes = 2,
+      ignore_opacity = true,
+      new_optimizations = true,
+    },
+  },
 })
+hl.layer_rule({ match = { namespace = "omarchy-bar" }, blur = true, blur_popups = true, ignore_alpha = 0.0 })
+-- @omarchy-glass-end
 
-hl.window_rule({
-	match = {
-		class = "kitty",
-	},
-	opacity = "0.9 override 0.9 override",
-})
+local opaque_apps = {
+	"brave-browser",
+}
 
-hl.window_rule({
-	name = "MathPad floating",
-	match = {
-		class = "Mathpad",
-	},
-	float = true,
-	size = "1200 850",
-	center = true,
-})
+for _, class in ipairs(opaque_apps) do
+	hl.window_rule({
+		match = { class = class },
+		opacity = "1.0 override 1.0 override",
+	})
+end

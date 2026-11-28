@@ -1,0 +1,544 @@
+======================================
+ OMARCHY PLUGIN & PACKAGE SNAPSHOT
+ Date: Sat Nov 28 08:56:09 AM CET 2026
+ Host: delloc
+======================================
+
+===== SYSTEM =====
+Linux delloc 7.3.6-1-omarchy #1 SMP PREEMPT_DYNAMIC Thu, 26 Nov 2026 11:38:59 +0000 x86_64 GNU/Linux
+NAME="Omarchy"
+PRETTY_NAME="Omarchy"
+ID=omarchy
+ID_LIKE=arch
+BUILD_ID="4.6.0rc1"
+VERSION_ID="4.6.0rc1"
+ANSI_COLOR="38;2;158;206;106"
+HOME_URL="https://omarchy.org/"
+DOCUMENTATION_URL="https://learn.omacom.io/2/the-omarchy-manual"
+SUPPORT_URL="https://discord.gg/tXFUdasqhY"
+BUG_REPORT_URL="https://github.com/omacom/omarchy/issues"
+LOGO=omarchy
+
+===== HYPRLAND =====
+Hyprland 0.57.2 built from branch v0.57.2 at commit 11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947 clean (VERSION: bump to 0.57.2).
+Date: Mon Nov 9 11:05:46 2026
+Tag: v0.57.2, commits: 8015
+
+Libraries:
+Hyprgraphics: built against 0.7.0, system has 0.7.0
+Hyprutils: built against 0.14.4, system has 0.14.4
+Hyprcursor: built against 0.1.14, system has 0.1.14
+Hyprlang: built against 0.6.8, system has 0.6.8
+Aquamarine: built against 0.16.0, system has 0.16.0
+
+Version ABI string: 11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947_aq_0.16_hu_0.14_hg_0.7_hc_0.1_hlg_0.6
+no flags were set
+
+
+Plugin hyprbars by Vaxry:
+	Handle: 561e05af99b0
+	Version: 1.0
+	Description: A plugin to add title bars to windows.
+
+
+
+
+===== ZSH / OH MY ZSH =====
+77:# Example format: plugins=(rails git textmate ruby lighthouse)
+78-# Add wisely, as too many plugins slow down shell startup.
+79:plugins=(
+80-    git
+81-    sudo
+82-    extract
+83-    zsh-autosuggestions
+84-    zsh-syntax-highlighting
+85-)
+86-source "$ZSH/oh-my-zsh.sh"
+87-# Zsh autosuggestions: brighter, visible text
+88-ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=#89dceb'
+89-ZSH_HIGHLIGHT_STYLES[comment]='fg=#8fa995'
+90-# User configuration
+91-
+92-# export MANPATH="/usr/local/man:$MANPATH"
+93-
+94-# You may need to manually set your language environment
+total 0
+drwxr-xr-x 1 eddy eddy  28 Nov  3 22:58 .
+drwxr-xr-x 1 eddy eddy  48 Nov  3 22:40 ..
+drwxr-xr-x 1 eddy eddy  36 Nov  3 22:40 example
+drwxr-xr-x 1 eddy eddy 160 Nov  3 22:58 fzf-tab
+
+===== NEOVIM / LAZY.NVIM =====
+{
+  "LazyVim": { "branch": "main", "commit": "0fa4a847929fc6beae40a3063615a58115678c34" },
+  "LuaSnip": { "branch": "master", "commit": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24" },
+  "aerial.nvim": { "branch": "master", "commit": "28fe6e822ae344544c379d60fcb13c9519a1f08a" },
+  "black-metal-theme-neovim": { "branch": "main", "commit": "14f15d89956a4cd9da3a40cb36982e6e1fa5a4f4" },
+  "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
+  "bufferline.nvim": { "branch": "main", "commit": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3" },
+  "bullets.vim": { "branch": "master", "commit": "81570b98ca44b4100b3ddcf8d9ca74b9a9b0c884" },
+  "catppuccin": { "branch": "main", "commit": "edefef779ab08ce1a4a404713e3012b0d202bd35" },
+  "clangd_extensions.nvim": { "branch": "main", "commit": "78c2ecd659d54972be17aa6ba2deac3c53223b80" },
+  "codecompanion.nvim": { "branch": "main", "commit": "14b4993a24fac8bb122ce524e25bb0f7f392afd6" },
+  "conform.nvim": { "branch": "master", "commit": "016802de402556da54c36bd7359b441266b01cdd" },
+  "diffview.nvim": { "branch": "main", "commit": "4516612fe98ff56ae0415a259ff6361a89419b0a" },
+  "fff.nvim": { "branch": "main", "commit": "8bb398151738dd3d68d843e8e169c0bcb93bcab3" },
+  "flash.nvim": { "branch": "main", "commit": "fcea7ff883235d9024dc41e638f164a450c14ca2" },
+  "flatten.nvim": { "branch": "main", "commit": "d92ca41e9c330f45c1b854a80c89c8488a9d730c" },
+  "friendly-snippets": { "branch": "main", "commit": "7a1c9f7897a4eb078b157a04c7af81e5869215b1" },
+  "fzf-lua": { "branch": "main", "commit": "a8312697c30b4d3b110fa3dc56e3699107aed9a0" },
+  "git-conflict.nvim": { "branch": "main", "commit": "4bbfdd92d547d2862a75b4e80afaf30e73f7bbb4" },
+  "git-worktree.nvim": { "branch": "main", "commit": "3ad8c17a3d178ac19be925284389c14114638ebb" },
+  "gitsigns.nvim": { "branch": "main", "commit": "c0862d382a35b7b45757d8d151a6a634c09bf3ce" },
+  "grug-far.nvim": { "branch": "main", "commit": "91b7e58b6ffc6ddad5acb7a7c1df21257724449e" },
+  "iron.nvim": { "branch": "master", "commit": "412bda80063d88f92041322655c35e5c34f341a0" },
+  "kitty-scrollback.nvim": { "branch": "main", "commit": "4994c85e0f291598d0748488653c83cb698fd281" },
+  "latex-eval.nvim": { "branch": "main", "commit": "884b5c09fc86337b9b39bfcb4f3758fe8e208eaf" },
+  "lazy.nvim": { "branch": "main", "commit": "85c7ff3711b730b4030d03144f6db6375044ae82" },
+  "lazydev.nvim": { "branch": "main", "commit": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d" },
+  "llm.nvim": { "branch": "main", "commit": "a36ef8065fd97e774c90dfde63ff5cfb732958ec" },
+  "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
+  "markdown-preview.nvim": { "branch": "master", "commit": "a923f5fc5ba36a3b17e289dc35dc17f66d0548ee" },
+  "mason-lspconfig.nvim": { "branch": "main", "commit": "761d376b5fbe6b21f659432ffadc1205c660176c" },
+  "mason.nvim": { "branch": "main", "commit": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d" },
+  "mdmath.nvim": { "branch": "main", "commit": "699acb27fd34bfdf92a43ce0abdd17f0c7a948fe" },
+  "mini.ai": { "branch": "main", "commit": "813d10a43d5d4eda4816e6a27eb6bf6250f75ea8" },
+  "mini.icons": { "branch": "main", "commit": "5d58117d176c133f4cb5585ec8cb3450881c89a0" },
+  "mini.nvim": { "branch": "main", "commit": "a321b535c75ca88ba7fddfd8eb5b583fbda50dd6" },
+  "mini.pairs": { "branch": "main", "commit": "e332261859814c307e72458222070f84b6d6f4e8" },
+  "neo-tree.nvim": { "branch": "main", "commit": "dfe9d8b520baf34340e9fc80dc1534401db2cb3a" },
+  "noice.nvim": { "branch": "main", "commit": "7bfd942445fb63089b59f97ca487d605e715f155" },
+  "nui.nvim": { "branch": "main", "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97" },
+  "nvim-colorizer.lua": { "branch": "master", "commit": "72a05f62c52241bc7441c820eb53946f92b2e6a4" },
+  "nvim-lint": { "branch": "master", "commit": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a" },
+  "nvim-lspconfig": { "branch": "master", "commit": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8" },
+  "nvim-spectre": { "branch": "master", "commit": "72f56f7585903cd7bf92c665351aa585e150af0f" },
+  "nvim-treesitter": { "branch": "main", "commit": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b" },
+  "nvim-treesitter-textobjects": { "branch": "main", "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187" },
+  "nvim-ts-autotag": { "branch": "main", "commit": "d7220b55e16ed3c04e88086256def5d282429493" },
+  "nvim-web-devicons": { "branch": "master", "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c" },
+  "oil.nvim": { "branch": "master", "commit": "d3733d933833a0e59b813ecec99341527adf0c28" },
+  "output-panel.nvim": { "branch": "master", "commit": "d3da2cc7f7da30ec893c611f7f31622f5fcca51a" },
+  "persistence.nvim": { "branch": "main", "commit": "b20b2a7887bd39c1a356980b45e03250f3dce49c" },
+  "plenary.nvim": { "branch": "master", "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b" },
+  "render-markdown.nvim": { "branch": "main", "commit": "a67f826164c38c836fc6060f32b275c4c43317a7" },
+  "snacks.nvim": { "branch": "main", "commit": "882c996cf28183f4d63640de0b4c02ec886d01f2" },
+  "telescope.nvim": { "branch": "master", "commit": "5255aa27c422de944791318024167ad5d40aad20" },
+  "todo-comments.nvim": { "branch": "main", "commit": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668" },
+  "toggleterm.nvim": { "branch": "main", "commit": "50ea089fc548917cc3cc16b46a8211833b9e3c7c" },
+  "tokyonight.nvim": { "branch": "main", "commit": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6" },
+  "trouble.nvim": { "branch": "main", "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a" },
+  "ts-comments.nvim": { "branch": "main", "commit": "a59d6092213447450191122c9346f309161504cb" },
+  "vim-commentary": { "branch": "master", "commit": "64a654ef4a20db1727938338310209b6a63f60c9" },
+  "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" }
+}
+/home/eddy/.config/nvim/lua/config/lazy.lua
+/home/eddy/.config/nvim/lua/config/options.lua
+/home/eddy/.config/nvim/lua/config/util/treesitter_utils.lua
+/home/eddy/.config/nvim/lua/config/autocmds.lua
+/home/eddy/.config/nvim/lua/config/keymaps.lua
+/home/eddy/.config/nvim/lua/plugins/blink.cmp.lua
+/home/eddy/.config/nvim/lua/plugins/clangd_extensions.lua
+/home/eddy/.config/nvim/lua/plugins/code-companion.lua
+/home/eddy/.config/nvim/lua/plugins/comment.lua
+/home/eddy/.config/nvim/lua/plugins/conform.lua
+/home/eddy/.config/nvim/lua/plugins/diffview.lua
+/home/eddy/.config/nvim/lua/plugins/disabled.lua
+/home/eddy/.config/nvim/lua/plugins/example.lua
+/home/eddy/.config/nvim/lua/plugins/fff.lua
+/home/eddy/.config/nvim/lua/plugins/flatten.lua
+/home/eddy/.config/nvim/lua/plugins/fzf.lua
+/home/eddy/.config/nvim/lua/plugins/gitconflict.lua
+/home/eddy/.config/nvim/lua/plugins/gitworktree.lua
+/home/eddy/.config/nvim/lua/plugins/iron.lua
+/home/eddy/.config/nvim/lua/plugins/kitty-scrollback.lua
+/home/eddy/.config/nvim/lua/plugins/lazyvim.lua
+/home/eddy/.config/nvim/lua/plugins/llm.lua
+/home/eddy/.config/nvim/lua/plugins/lsp-config.lua
+/home/eddy/.config/nvim/lua/plugins/luasnippets.lua
+/home/eddy/.config/nvim/lua/plugins/markdown.lua
+/home/eddy/.config/nvim/lua/plugins/mdmath.lua
+/home/eddy/.config/nvim/lua/plugins/nvim-cmp.lua
+/home/eddy/.config/nvim/lua/plugins/nvim-lint.lua
+/home/eddy/.config/nvim/lua/plugins/oil.lua
+/home/eddy/.config/nvim/lua/plugins/output-panel.lua
+/home/eddy/.config/nvim/lua/plugins/render-markdown.lua
+/home/eddy/.config/nvim/lua/plugins/snacks.lua
+/home/eddy/.config/nvim/lua/plugins/spectre.lua
+/home/eddy/.config/nvim/lua/plugins/telescope.lua
+/home/eddy/.config/nvim/lua/plugins/theme.lua
+/home/eddy/.config/nvim/lua/plugins/toggleterm.lua
+/home/eddy/.config/nvim/lua/plugins/treesitter.lua
+/home/eddy/.config/nvim/lua/plugins/obsidian.lua.bak
+/home/eddy/.config/nvim/lua/plugins/aerial.lua
+/home/eddy/.config/nvim/lua/plugins/bullets.lua
+/home/eddy/.config/nvim/lua/plugins/colorizer.lua
+/home/eddy/.config/nvim/lua/plugins/latex-eval.lua
+/home/eddy/.config/nvim/lua/build.lua
+
+===== TMUX =====
+
+===== KITTY =====
+
+===== INSTALLED EXPLICIT PACKAGES =====
+aether
+alsa-utils
+amd-ucode
+aria2
+asdcontrol
+avahi
+base
+base-devel
+bash-completion
+bat
+bitwarden
+bitwarden-cli
+bluez
+bluez-tools
+bluez-utils
+bolt
+brave-bin
+brightnessctl
+btop
+btrfs-progs
+chafa
+chromium
+cliamp
+cmatrix
+crun
+cuda
+cups
+cups-filters
+cups-pk-helper
+ddcutil
+disktree-bin
+distrobox
+docker
+docker-buildx
+docker-compose
+dosfstools
+dotnet-runtime
+dpkg
+duo_unix
+efibootmgr
+evince
+exfatprogs
+expac
+eza
+fakeroot
+fantasi
+fastfetch
+fcitx5
+fcitx5-chewing
+fcitx5-chinese-addons
+fcitx5-gtk
+fcitx5-hangul
+fcitx5-mozc
+fcitx5-qt
+fcitx5-table-extra
+fd
+ffmpeg
+ffmpegthumbnailer
+flatpak
+flowtunes
+folio
+fontconfig
+foot
+fzf
+fzf-tab
+ghostscript
+gimp
+git
+github-cli
+glib2-devel
+gliff
+gnome-disk-utility
+gnome-keyring
+gnome-themes-extra
+gpu-screen-recorder
+grim
+gst-plugin-pipewire
+gum
+gvfs-mtp
+gvfs-nfs
+gvfs-smb
+hdf5-openmpi
+herdr
+hype
+hyprland
+hyprland-guiutils
+hyprland-preview-share-picker
+hyprpicker
+hyprsunset
+iio-sensor-proxy
+imagemagick
+inetutils
+inotify-tools
+intel-media-driver
+intel-ucode
+inxi
+jq
+kdeconnect
+kernel-modules-hook
+kitty
+kmscon
+lazygit
+less
+lib32-nvidia-580xx-utils
+libinput-tools
+libpulse
+libreoffice-fresh
+libsecret
+libvips
+libyaml
+limine
+linux-firmware
+linux-omarchy
+linux-omarchy-headers
+localsend
+lua51
+luarocks
+man-db
+mariadb-libs
+mise-bin
+mkinitcpio
+monologue
+moonlight-qt
+mpv
+neovim
+networkmanager
+nordvpn-bin
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+nss-mdns
+nvidia-580xx-dkms
+nvidia-580xx-utils
+obsidian
+omacalc
+omacut
+omarchy
+omarchy-hyprland-titlebars
+omarchy-keyring
+omarchy-local-ai
+omarchy-nvim
+omarchy-power-profiles-daemon
+omarchy-screensaver
+omarchy-settings
+omarchy-themes-loops
+omasnap
+omaview
+omawrite
+openmpi
+openssh
+owe
+pacman-contrib
+pamixer
+papers
+pi-coding-agent
+pinta
+pipewire
+pipewire-alsa
+pipewire-jack
+pipewire-pulse
+playwright-cli
+plocate
+plymouth
+podman
+postgresql-libs
+python-gobject
+python-poetry-core
+qemu-user-static-binfmt
+qrencode
+qt6-base
+qt6-declarative
+qt6-imageformats
+qt6-multimedia
+qt6-svg
+qt6-wayland
+qtengine
+quickshell
+ripgrep
+rnote
+rtkit
+ruby
+rust
+sddm
+signed
+skopeo
+slurp
+snapd
+snapper
+socat
+sof-firmware
+spotify
+starship
+stow
+sudo
+superwhisper-bin
+system-config-printer
+tailscale
+tesseract
+tesseract-data-eng
+texlive-basic
+texlive-binextra
+texlive-fontsrecommended
+texlive-latex
+texlive-latexextra
+texlive-latexrecommended
+texlive-mathscience
+texlive-pictures
+thermald
+tk
+tldr
+tmux
+tobi-try
+tree
+tree-sitter-cli
+ttf-ia-writer
+ttf-jetbrains-mono-nerd-basic
+ttfx
+tzupdate
+udiskie
+ufw
+ufw-docker
+unzip
+usage
+usbutils
+uv
+uwsm
+vi
+vpl-gpu-rt
+vulkan-intel
+whois
+wireless-regdb
+wireplumber
+wl-clipboard
+woff2-font-awesome
+wtype
+xdg-desktop-portal-gtk
+xdg-desktop-portal-hyprland
+xdg-terminal-exec
+xdg-user-dirs
+xorg-xrandr
+xorg-xsetroot
+xournalpp
+yay
+yt-dlp
+zbar
+zoxide
+zram-generator
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+
+===== AUR / FOREIGN PACKAGES =====
+duo_unix
+fzf-tab
+snapd
+
+===== OMARCHY CONFIG FILES =====
+/home/eddy/.config/omarchy/branding/about.txt
+/home/eddy/.config/omarchy/branding/screensaver.txt
+/home/eddy/.config/omarchy/defaults/dictation.lock
+/home/eddy/.config/omarchy/defaults/dictation
+/home/eddy/.config/omarchy/extensions/omarchy-menu.jsonc
+/home/eddy/.config/omarchy/hooks/battery-low.d/play-warning-sound.sample
+/home/eddy/.config/omarchy/hooks/font-set.d/show-font-notification.sample
+/home/eddy/.config/omarchy/hooks/post-boot.d/weather.sample
+/home/eddy/.config/omarchy/hooks/post-update.d/show-update-notification.sample
+/home/eddy/.config/omarchy/hooks/post-update.d/setup-fingerprint.hook
+/home/eddy/.config/omarchy/hooks/post-update.d/setup-agent.hook
+/home/eddy/.config/omarchy/hooks/post-update.d/tablet-verify.hook
+/home/eddy/.config/omarchy/hooks/pre-refresh-pacman.d/add-custom-repo.sample
+/home/eddy/.config/omarchy/hooks/theme-set.d/show-theme-notification.sample
+/home/eddy/.config/omarchy/hooks/theme-set.d/10-owe-sync
+/home/eddy/.config/omarchy/themed/alacritty.toml.tpl.sample
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/.gitignore
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/BitwardenModel.js
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/CHANGELOG.md
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/ChoiceTile.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/CustomFieldsEditor.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/DetailField.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/FidoModel.js
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/FidoSetupScreen.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/FidoUnlock.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/FormPickerRow.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/LICENSE
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/LidState.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/LineField.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/NumberEntry.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/Panel.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/README.md
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/RepromptConfirm.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SECURITY.md
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SecretField.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/Service.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshAgentSettings.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshApprovalPopup.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshApprovalScreen.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshCaption.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshSectionHeader.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/SshUnlockScreen.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/StatusNotice.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/TotpModel.js
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/UnlockForm.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/VaultCollector.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/VaultProcess.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/WheelScroll.qml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/bw-fast-exit.js
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/bw-login-code.js
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/deny.toml
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/manifest.json
+/home/eddy/.config/omarchy/plugins/io.github.elevate08.qs-bitwarden-cli/preview.png
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/.gitignore
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/App.qml
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/BarWidget.qml
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/CHANGELOG.md
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/CLAUDE.md
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/LICENSE
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/MiniPlayer.qml
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/README.md
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/Service.qml
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/manifest.json
+/home/eddy/.config/omarchy/plugins/namelessnovice.sporetify/preview.png
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/.gitignore
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/Arrange.qml
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/DisplayStore.qml
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/LICENSE
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/Model.js
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/Panel.qml
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/README.md
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/manifest.json
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/monitors-lua.sh
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/preview.png
+/home/eddy/.config/omarchy/plugins/io.github.fluffet.display/qmldir
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/LICENSE
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/Panel.qml
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/README.md
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/gpu-stats.sh
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/manifest.json
+/home/eddy/.config/omarchy/plugins/skyhonnor.performance/preview.png
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/.gitignore
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/Attractor.qml
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/Cargo.lock
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/Cargo.toml
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/LICENSE
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/README.md
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/manifest.json
+/home/eddy/.config/omarchy/plugins/io.github.lavart.attractor/preview.jpg
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/.gitignore
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/LICENSE
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/README.md
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/RotationLock.qml
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/Service.qml
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/manifest.json
+/home/eddy/.config/omarchy/plugins/andreiyurik.tablet-mode/preview.png
+/home/eddy/.config/omarchy/plugins/lutfi.glass/.gitignore
+/home/eddy/.config/omarchy/plugins/lutfi.glass/LICENSE
+/home/eddy/.config/omarchy/plugins/lutfi.glass/Panel.qml
+/home/eddy/.config/omarchy/plugins/lutfi.glass/README.md
+/home/eddy/.config/omarchy/plugins/lutfi.glass/manifest.json
+/home/eddy/.config/omarchy/plugins/lutfi.glass/preview.png
+/home/eddy/.config/omarchy/shell.json
+/home/eddy/.config/omarchy/shell.toml
