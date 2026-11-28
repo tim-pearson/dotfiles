@@ -56,6 +56,10 @@
 -- hl.gesture({ fingers = 3, direction = "left", action = function() hl.dispatch(hl.dsp.focus({ direction = "l" })) end })
 -- hl.gesture({ fingers = 3, direction = "right", action = function() hl.dispatch(hl.dsp.focus({ direction = "r" })) end })
 
+hl.gesture({ fingers = 3, direction = "up", action = "unset" })
+hl.gesture({ fingers = 3, direction = "down", action = "unset" })
+hl.gesture({ fingers = 3, direction = "left", action = "unset" })
+hl.gesture({ fingers = 3, direction = "right", action = "unset" })
 -- CUSTOM
 -- Swap Caps Lock and Escape
 hl.config({
@@ -76,3 +80,15 @@ hl.config({
 		},
 	},
 })
+
+-- >>> Swipe Control (io.github.workingtitle.gestures)
+-- Trackpad gestures, Mission Control and bar popup navigation. Remove this
+-- block from the plugin's settings popup, or delete it by hand.
+do
+	local ok, err =
+		pcall(dofile, os.getenv("HOME") .. "/.config/omarchy/plugins/io.github.workingtitle.gestures/gestures.lua")
+	if not ok then
+		print("swipe control: " .. tostring(err))
+	end
+end
+-- <<< Swipe Control
