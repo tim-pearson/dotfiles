@@ -93,6 +93,17 @@ environment modules). If it isn't there, the right-hand column says how to get i
 | **zsh** | terminal shell | `zsh --version` | Falls back to `$SHELL` automatically |
 | **jsregexp** (LuaSnip) | regex snippet transforms | — | Uncomment `build = "make install_jsregexp"` in `completion.lua`. Your cpp snippets don't need it |
 
+### GitHub over SSH (default)
+
+The work PC reaches GitHub over SSH only, so lazy.nvim, every plugin and the treesitter parsers
+are cloned from `git@github.com:...`. `ssh -T git@github.com` must work without prompting:
+github.com must already be in `known_hosts`, and the key needs no passphrase or must be loaded in `ssh-agent`.
+Git runs with `BatchMode=yes`, so a prompt makes it fail instead of hanging.
+To use HTTPS instead (e.g. at home), start nvim with `NVIM_GIT_HTTPS=1`.
+
+If a previous attempt left half-finished clones (`*.cloning` in `~/.local/share/<appname>/lazy/`),
+delete those entries and restart nvim.
+
 ### No network to GitHub on the work machine?
 
 lazy.nvim, every plugin and the treesitter parsers are fetched from GitHub. If the work PC can't reach it:

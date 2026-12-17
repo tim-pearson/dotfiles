@@ -3,6 +3,8 @@
 -- nvim-treesitter has two branches:
 --   main   : what your main config uses. Needs Neovim >= 0.12 AND the `tree-sitter` CLI (>= 0.26.1).
 --   master : frozen, but only needs a C compiler. Works on Neovim 0.10/0.11.
+--            Over SSH (vim.g.git_ssh) parsers are fetched with git instead of curl.
+--   (main downloads parser tarballs over HTTPS with curl, so it won't work over SSH-only.)
 -- We pick automatically so this works on an older/locked-down work machine.
 local use_main = vim.fn.has("nvim-0.12") == 1 and vim.fn.executable("tree-sitter") == 1
 
@@ -64,6 +66,16 @@ return {
   lazy = false,
   build = ":TSUpdate",
   config = function()
+    if vim.g.git_ssh then
+      -- download parser sources with `git clone git@github.com:...` instead of curl over HTTPS
+      require("nvim-treesitter.install").prefer_git = true
+      for _, cfg in pairs(require("nvim-treesitter.parsers").get_parser_configs()) do
+        local url = cfg.install_info and cfg.install_info.url
+        if url then
+          cfg.install_info.url = url:gsub("^https://github%.com/", "git@github.com:")
+        end
+      end
+    end
     require("nvim-treesitter.configs").setup({
       ensure_installed = parsers,
       highlight = { enable = true },
