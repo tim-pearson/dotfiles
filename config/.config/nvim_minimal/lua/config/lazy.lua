@@ -1,15 +1,30 @@
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
+-- Never let git hang waiting for a username/password prompt nobody can see
+-- (that shows up as a black screen on first start behind a proxy/firewall).
+vim.env.GIT_TERMINAL_PROMPT = "0"
+
 if not (vim.uv or vim.loop).fs_stat(lazypath) then
   local lazyrepo = "https://github.com/folke/lazy.nvim.git"
-  local out = vim.fn.system({ "git", "clone", "--filter=blob:none", "--branch=stable", lazyrepo, lazypath })
-  if vim.v.shell_error ~= 0 then
-    vim.api.nvim_echo({
-      { "Failed to clone lazy.nvim:\n", "ErrorMsg" },
-      { out, "WarningMsg" },
-      { "\nPress any key to exit..." },
-    }, true, {})
-    vim.fn.getchar()
-    os.exit(1)
+  vim.api.nvim_echo({ { "Installing lazy.nvim from " .. lazyrepo .. " (60s timeout)..." } }, true, {})
+  vim.cmd("redraw")
+  local res = vim
+    .system({ "git", "clone", "--filter=blob:none", "--branch=stable", lazyrepo, lazypath }, {
+      text = true,
+      timeout = 60000,
+      env = { GIT_TERMINAL_PROMPT = "0" },
+    })
+    :wait()
+  if res.code ~= 0 then
+    vim.fn.delete(lazypath, "rf") -- don't leave a half-cloned dir behind
+    vim.schedule(function()
+      vim.api.nvim_echo({
+        { "Failed to clone lazy.nvim" .. (res.signal == 15 and " (timed out)" or "") .. ":\n", "ErrorMsg" },
+        { (res.stderr or "") .. "\n", "WarningMsg" },
+        { "Starting without plugins. Check git can reach github.com (proxy: https_proxy / git config http.proxy),\n" },
+        { "or copy a lazy/ dir from another machine into " .. vim.fn.stdpath("data") .. "\n" },
+      }, true, {})
+    end)
+    return
   end
 end
 vim.opt.rtp:prepend(lazypath)
