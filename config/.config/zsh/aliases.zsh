@@ -38,6 +38,50 @@ alias squelchbox-mpk="squelchbox --backend alsa --midi-input \"MPK Mini Mk II:MP
 alias op="omarchy plugin"
 
 
+
+function snippdf() {
+    if (( $# < 2 )); then
+        echo "Usage: snippdf <file.pdf> <page|start-end> [...]"
+        return 1
+    fi
+
+    local input="$1"
+    shift
+
+    [[ -f "$input" ]] || {
+        echo "Error: File not found: $input"
+        return 1
+    }
+
+    local output="${input%.pdf}_snipped.pdf"
+    local pages=()
+
+    for range in "$@"; do
+        if [[ "$range" =~ ^[0-9]+-[0-9]+$ ]]; then
+            local start="${range%-*}"
+            local end="${range#*-}"
+
+            if (( start < 1 || end < start )); then
+                echo "Invalid range: $range"
+                return 1
+            fi
+
+        elif [[ "$range" =~ ^[0-9]+$ ]] && (( range > 0 )); then
+            start="$range"
+            end="$range"
+        else
+            echo "Invalid page range: $range"
+            return 1
+        fi
+
+        pages+=("$start-$end")
+    done
+
+    qpdf "$input" --pages . "${pages[@]}" -- "$output" || return 1
+
+    echo "Created: $output"
+    qpdf --show-npages "$output"
+}
 function print_files() {
     local dir="$1"
     if [[ ! -d "$dir" ]]; then
@@ -91,6 +135,32 @@ function cat() {
 function assinate(){
   kill -9 $(pidof "$1")
 }
+
+
+function rsync-from-llr_cluster() {
+    local src="$1"
+    rsync -avh --progress "llr_cluster:/home/llr/cea/pearson/${src}" "$HOME/rcv_dir/"
+}
+function rsync-smilei-llr_cluster() {
+    rsync -avh --progress "$@" "llr_cluster:/home/llr/cea/pearson/smilei-v6/"
+}
+# LLR_HOME="/home/llr/cea/pearson"
+# LLR_SCRATCH="/YOUR/SCRATCH/PATH"
+# function rsync-to-llr_cluster() {
+#     local target="$1"
+#     shift
+
+#     case "$target" in
+#         home)    remote="$LLR_HOME" ;;
+#         scratch) remote="$LLR_SCRATCH" ;;
+#         *)
+#             echo "Usage: rsync-to-llr_cluster {home|scratch} <files...>"
+#             return 1
+#             ;;
+#     esac
+
+#     rsync -avh --progress "$@" "llr_cluster:${remote}/"
+# }
 
 function rsync-to-dellio() {
     rsync -avh --progress "$@"  "tidy@dellio:/home/tidy/rcv_dir/"

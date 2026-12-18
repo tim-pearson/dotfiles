@@ -84,11 +84,11 @@
 -- @omarchy-glass-start
 hl.config({
   decoration = {
-    active_opacity = 0.78,
-    inactive_opacity = 0.68,
+    active_opacity = 1.00,
+    inactive_opacity = 0.90,
     blur = {
       enabled = true,
-      size = 6,
+      size = 8,
       passes = 2,
       ignore_opacity = true,
       new_optimizations = true,
@@ -100,6 +100,7 @@ hl.layer_rule({ match = { namespace = "omarchy-bar" }, blur = true, blur_popups 
 
 local opaque_apps = {
 	"brave-browser",
+	"org.gnome.Evince",
 }
 
 for _, class in ipairs(opaque_apps) do

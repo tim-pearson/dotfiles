@@ -72,7 +72,7 @@ o.bind("SUPER + SHIFT + Q", "Close window", hl.dsp.window.close())
 o.bind("SUPER + W", "Keybindings", "omarchy menu keybindings")
 
 -- Super + B → Bitwarden
-o.bind("SUPER + P", "Bitwarden", "omarchy-shell io.github.elevate08.qs-bitwarden-cli toggle")
+o.bind("SUPER + B", "Bitwarden", "omarchy-shell io.github.elevate08.qs-bitwarden-cli toggle")
 
 hl.unbind("SUPER + F")
 o.bind("SUPER + F", "Full width", hl.dsp.window.fullscreen({ mode = "maximized" }))

@@ -57,4 +57,4 @@ hl.monitor({ output = "", mode = "preferred", position = "auto", scale = omarchy
 --   scale = 1
 -- })
 
-hl.monitor({ output = "DP-2", mode = "preferred", position = "auto", scale = 1, transform = 1 })
+-- hl.monitor({ output = "DP-2", mode = "preferred", position = "auto", scale = 1, transform = 1 })
